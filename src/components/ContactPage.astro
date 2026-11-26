@@ -29,7 +29,7 @@ const { content, footer } = Astro.props;
     <h1 class="section-title">{content.title}</h1>
     <p class="contact-intro" set:html={content.intro}></p>
 
-    <form class="contact-form" action="mailto:cubesat@seds.ca" method="post" enctype="text/plain">
+    <form class="contact-form" action="mailto:shivam.khera@seds.ca" method="post" enctype="text/plain">
       <div class="form-group">
         <label for="name">{content.form.name}</label>
         <input type="text" id="name" name="name" required placeholder={content.placeholders.name} />
