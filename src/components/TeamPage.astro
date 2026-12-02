@@ -121,7 +121,7 @@ const { content, teamMembers, footer } = Astro.props;
   }
   .team-member:hover .member-photo-placeholder {
     transform: scale(1.05);
-    box-shadow: 0 0 20px rgba(224, 176, 255, 0.4);
+    box-shadow: 0 0 20px rgba(197, 228, 236, 0.45);
   }
   .member-photo-placeholder {
     width: 180px;
@@ -129,7 +129,7 @@ const { content, teamMembers, footer } = Astro.props;
     background: rgba(255,255,255,0.1);
     border-radius: 50%;
     margin: 0 auto 1.5rem;
-    border: 3px solid #e0b0ff;
+    border: 3px solid var(--color-highlight);
     transition: transform 0.3s, box-shadow 0.3s;
     overflow: hidden;
     display: flex;
@@ -147,7 +147,7 @@ const { content, teamMembers, footer } = Astro.props;
     font-weight: 700;
     font-size: 1.2rem;
     margin-bottom: 0.4rem;
-    color: #e0b0ff;
+    color: var(--color-highlight);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -157,7 +157,6 @@ const { content, teamMembers, footer } = Astro.props;
     display: inline-flex;
     align-items: center;
     transition: transform 0.3s ease;
-    filter: brightness(0) saturate(100%) invert(87%) sepia(25%) saturate(1043%) hue-rotate(215deg) brightness(104%) contrast(101%);
   }
   .linkedin-icon-small img {
     width: 20px;
@@ -177,7 +176,7 @@ const { content, teamMembers, footer } = Astro.props;
     color: #ccc;
   }
   .read-more {
-    color: #e0b0ff;
+    color: var(--color-highlight);
     font-size: 0.85rem;
   }
 
@@ -197,8 +196,8 @@ const { content, teamMembers, footer } = Astro.props;
     backdrop-filter: blur(5px);
   }
   .modal-content {
-    background: #461478;
-    background: linear-gradient(145deg, rgba(70, 20, 120, 0.95), rgba(40, 10, 80, 0.95));
+    background: #12282f;
+    background: linear-gradient(145deg, rgba(28, 62, 72, 0.97), rgba(12, 28, 34, 0.97));
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
     padding: 2rem 6rem;
@@ -261,7 +260,6 @@ const { content, teamMembers, footer } = Astro.props;
   .linkedin-icon-large {
     display: inline-flex;
     transition: transform 0.3s ease;
-    filter: brightness(0) saturate(100%) invert(87%) sepia(25%) saturate(1043%) hue-rotate(215deg) brightness(104%) contrast(101%);
     flex-shrink: 0;
   }
   .linkedin-icon-large img {
@@ -277,7 +275,7 @@ const { content, teamMembers, footer } = Astro.props;
     aspect-ratio: 1;
     background: rgba(255,255,255,0.1);
     border-radius: 50%;
-    border: 3px solid #e0b0ff;
+    border: 3px solid var(--color-highlight);
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -297,7 +295,7 @@ const { content, teamMembers, footer } = Astro.props;
   #modal-name {
     font-size: 2rem;
     margin-bottom: 0.5rem;
-    color: #e0b0ff;
+    color: var(--color-highlight);
   }
   #modal-role {
     font-size: 1.2rem;

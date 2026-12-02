@@ -1,11 +1,13 @@
 :root {
-  --color-bg-deep: #13002b;
-  --color-bg-light: #2c0052;
-  --color-primary: #8a2be2;
-  --color-secondary: #ff00ff;
+  --color-bg-deep: #0a1418;
+  --color-bg-light: #16343c;
+  --color-primary: #4d7b89;
+  --color-button: #518c9e;
+  --color-secondary: #e4b07a;
   --color-text-main: #ffffff;
   --color-text-muted: #e0e0e0;
-  --color-accent: #00ffff;
+  --color-accent: #8ec9d6;
+  --color-highlight: #c5e4ec;
   --font-body: 'Outfit', sans-serif;
   --gradient-main: linear-gradient(135deg, var(--color-bg-deep) 0%, var(--color-bg-light) 100%);
   --gradient-glass: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
@@ -13,7 +15,8 @@
 
 html {
   font-family: var(--font-body);
-  background: var(--color-bg-deep);
+  background: var(--gradient-main);
+  background-attachment: fixed;
   color: var(--color-text-main);
   scroll-behavior: smooth;
   min-height: 100vh;
@@ -190,29 +193,31 @@ a {
 }
 
 .lang-btn.active {
-  background: var(--color-primary);
+  background: var(--color-button);
   color: white;
-  box-shadow: 0 2px 10px rgba(138, 43, 226, 0.3);
+  box-shadow: 0 2px 10px rgba(81, 140, 158, 0.55);
 }
 
 .btn {
   display: inline-block;
   padding: 0.8rem 2rem;
-  background: var(--color-primary);
+  background: var(--color-button);
   color: white;
   border-radius: 50px;
   font-weight: 600;
-  transition: transform 0.2s, box-shadow 0.2s;
-  border: none;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  border: 1px solid rgba(197, 228, 236, 0.7);
   cursor: pointer;
   text-align: center;
   min-height: 44px;
   min-width: 44px;
+  box-shadow: 0 4px 16px rgba(81, 140, 158, 0.45);
 }
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(138, 43, 226, 0.4);
+  background: #5c9aab;
+  box-shadow: 0 8px 22px rgba(116, 180, 196, 0.55);
 }
 
 @media (max-width: 768px) {
@@ -243,7 +248,7 @@ a {
   font-size: 2.5rem;
   text-align: center;
   margin-bottom: 2rem;
-  background: linear-gradient(to right, #fff, #bbaadd);
+  background: linear-gradient(to right, #fff, var(--color-highlight));
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -255,7 +260,8 @@ a {
   }
 }
 
-.highlight-link {
+.highlight-link,
+.link-highlight {
   color: var(--color-accent);
   text-decoration: underline;
 }

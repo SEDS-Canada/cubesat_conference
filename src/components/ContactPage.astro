@@ -81,10 +81,6 @@ const { content, footer } = Astro.props;
     text-align: center;
     margin-bottom: 2rem;
   }
-  .link-highlight {
-    color: #e0b0ff;
-    text-decoration: underline;
-  }
   .contact-form {
     display: flex;
     flex-direction: column;
@@ -97,7 +93,7 @@ const { content, footer } = Astro.props;
   }
   label {
     font-weight: 600;
-    color: #e0b0ff;
+    color: var(--color-highlight);
   }
   input, textarea {
     padding: 1rem;
